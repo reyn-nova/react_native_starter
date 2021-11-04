@@ -68,3 +68,4 @@ buck-out/
 support-files/references/build-time.json
 
 package-lock.json
+config.bat
